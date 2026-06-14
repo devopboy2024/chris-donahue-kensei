@@ -1,0 +1,7 @@
+Shipment_ID,Vendor,Item,Tracking_Number,Ship_Date,Expected_Delivery,Actual_Delivery,Status
+SHP-1001,Anderson's Custom Interiors,Front Seat Upholstery,7.94628E+11,10-10-2026,14-10-2026,14-10-2026,Delivered
+SHP-1002,Anderson's Custom Interiors,Rear Seat Upholstery,7.94628E+11,10-10-2026,14-10-2026,14-10-2026,Delivered
+SHP-1003,Anderson's Custom Interiors,Headliner Material,7.94628E+11,10-10-2026,14-10-2026,14-10-2026,Delivered
+SHP-1004,Anderson's Custom Interiors,Door Panel Material,7.94628E+11,10-10-2026,14-10-2026,14-10-2026,Delivered
+SHP-1005,Ironhorse Hydraulics,Hydraulic Pump Kit,,19-10-2026,24-10-2026,,Pending
+SHP-1006,Ironhorse Hydraulics,Hydraulic Lines,,19-10-2026,24-10-2026,,Pending

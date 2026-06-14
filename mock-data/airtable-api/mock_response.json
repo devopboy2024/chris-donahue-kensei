@@ -1,0 +1,16 @@
+{
+  "records": [
+    {
+      "task": "Upholstery Installation",
+      "status": "In Progress"
+    },
+    {
+      "task": "Hydraulic System Repair",
+      "status": "Pending"
+    },
+    {
+      "task": "Final Vehicle Inspection",
+      "status": "Pending"
+    }
+  ]
+}

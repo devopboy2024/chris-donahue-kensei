@@ -1,0 +1,29 @@
+{
+  "messages": [
+    {
+      "id": "msg16",
+      "date": "2026-10-09",
+      "subject": "Deposit Received and Production Slot Reserved"
+    },
+    {
+      "id": "msg17",
+      "date": "2026-10-21",
+      "subject": "Upholstery Project Status Update"
+    },
+    {
+      "id": "msg18",
+      "date": "2026-10-02",
+      "subject": "Apprenticeship Review Reminder"
+    },
+    {
+      "id": "msg19",
+      "date": "2026-10-12",
+      "subject": "Grandma Rose Appointment Reminder"
+    },
+    {
+      "id": "msg20",
+      "date": "2026-10-10",
+      "subject": "Wedding Day Schedule"
+    }
+  ]
+}

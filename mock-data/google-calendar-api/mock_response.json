@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "id": "EVT-1001",
+      "title": "Apprenticeship Review",
+      "date": "2026-10-07"
+    },
+    {
+      "id": "EVT-1002",
+      "title": "Grandma Rose Cardiology Appointment",
+      "date": "2026-10-14"
+    },
+    {
+      "id": "EVT-1003",
+      "title": "Dylan Wedding Ceremony",
+      "date": "2026-10-18"
+    },
+    {
+      "id": "EVT-1005",
+      "title": "Upholstery Pickup Appointment",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "EVT-1007",
+      "title": "Desert Car Classic",
+      "date": "2026-10-25"
+    }
+  ]
+}

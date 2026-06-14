@@ -1,0 +1,69 @@
+task_id: chris_donahue_october_review
+
+title: October Project Readiness Review
+
+category: Operations & QA
+
+subcategory: Document Processing
+
+difficulty: medium
+
+persona: Chris Donahue
+
+objective: >
+Review the available records related to vendor payments,
+upholstery work, shipping activity, apprenticeship obligations,
+family commitments, and project milestones. Reconcile conflicting
+information when necessary and determine the current status of
+outstanding obligations, scheduled commitments, deliveries, and
+project readiness before the final vehicle debut.
+
+expected_output: >
+Produce an evidence-based summary that identifies active obligations,
+confirmed events, payment status, delivery outcomes, project
+milestones, and unresolved items requiring attention.
+
+skills:
+
+* document_review
+* document_reconciliation
+* receipt_processing
+* payment_verification
+* timeline_reconciliation
+* schedule_validation
+* cross_document_reasoning
+
+constraints:
+
+* Use only information supported by the provided records.
+* Do not invent payments, deliveries, appointments, vendors, or project updates.
+* Prefer confirmed records over estimates when conflicts exist.
+* Reconcile information across multiple records when applicable.
+* Distinguish completed, pending, and outstanding items.
+* Base conclusions on documented evidence.
+
+data_sources:
+
+* pdf
+* xlsx
+* docx
+* csv
+* png
+
+evaluation:
+rubric_file: rubric.json
+gtfa_file: gtfa.md
+test_file: test_outputs.py
+weights_file: test_weights.json
+
+deliverable_format: markdown
+
+success_criteria:
+
+* Correctly identifies active and superseded records.
+* Correctly verifies payment status.
+* Correctly verifies delivery outcomes.
+* Correctly identifies confirmed events and commitments.
+* Correctly identifies outstanding obligations.
+* Resolves contradictions using supporting evidence.
+* Produces conclusions supported by the provided documents.

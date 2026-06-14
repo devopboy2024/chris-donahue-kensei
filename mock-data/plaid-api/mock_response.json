@@ -1,0 +1,20 @@
+{
+  "transactions": [
+    {
+      "id": "TXN-1001",
+      "amount": 250.0
+    },
+    {
+      "id": "TXN-1002",
+      "amount": 800.0
+    },
+    {
+      "id": "TXN-1003",
+      "amount": 100.0
+    },
+    {
+      "id": "TXN-1004",
+      "amount": 180.0
+    }
+  ]
+}

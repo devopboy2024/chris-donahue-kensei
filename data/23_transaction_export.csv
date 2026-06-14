@@ -1,0 +1,7 @@
+Transaction_ID,Date,Description,Category,Amount,Type,Status
+TXN-1001,03-10-2026,Side Electrical Work Deposit,Income,250,Credit,Posted
+TXN-1002,09-10-2026,Cash Withdrawal Branch 51st Ave,Cash Withdrawal,800,Debit,Posted
+TXN-1003,15-10-2026,Tool Loan Payment,Loan Payment,100,Debit,Posted
+TXN-1004,20-10-2026,Side Electrical Work Deposit,Income,180,Credit,Posted
+TXN-1005,25-10-2026,Car Show Registration Fee,Event Expense,125,Debit,Posted
+TXN-1006,28-10-2026,Fuel Purchase,Transportation,94.25,Debit,Posted
